@@ -28,4 +28,3 @@ print("Número de hijos:              ", hijos)
 print("Porcentaje aplicado:          ", porcentaje, "%")
 print("Pensión mensual:              S/", pension)
 print("Lo que le queda al obligado:  S/", restante)
-
